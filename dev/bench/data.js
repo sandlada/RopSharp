@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797587854956,
+  "lastUpdate": 1797672733666,
   "repoUrl": "https://github.com/sandlada/RopSharp",
   "entries": {
     "RopSharp": [
@@ -25700,6 +25700,520 @@ window.BENCHMARK_DATA = {
             "value": 13150.38370259603,
             "unit": "ns",
             "range": "± 127.21574234188675"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Kai Orion",
+            "username": "kai-orion",
+            "email": "bre97.web@gmail.com"
+          },
+          "committer": {
+            "name": "Kai Orion",
+            "username": "kai-orion",
+            "email": "bre97.web@gmail.com"
+          },
+          "id": "f0e401e3d6cc152b49ceb32aa6bd9e0510fd5195",
+          "message": "ci: fix analyzer deps.json race and AOT global property leak",
+          "timestamp": "2026-11-15T03:53:24Z",
+          "url": "https://github.com/sandlada/RopSharp/commit/f0e401e3d6cc152b49ceb32aa6bd9e0510fd5195"
+        },
+        "date": 1797672732940,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.AsyncBenchmarks.MapOkAsync_Completed",
+            "value": 29.60849642753601,
+            "unit": "ns",
+            "range": "± 1.0695175147299805"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.AsyncBenchmarks.MapOkAsync_Pending",
+            "value": 1152.8969389597576,
+            "unit": "ns",
+            "range": "± 27.08146105159688"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.AsyncBenchmarks.BindOkAsync_Completed",
+            "value": 32.110772520303726,
+            "unit": "ns",
+            "range": "± 0.559468802423308"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.AsyncBenchmarks.BindOkAsync_Pending",
+            "value": 1273.8515402475994,
+            "unit": "ns",
+            "range": "± 16.05849555260933"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.AsyncBenchmarks.MapErrAsync_OnErr",
+            "value": 38.06822091341019,
+            "unit": "ns",
+            "range": "± 1.3644820314004"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.AsyncBenchmarks.MapOkAsync_OnErr",
+            "value": 25.404403348763783,
+            "unit": "ns",
+            "range": "± 0.2394334809410263"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.CollectionBenchmarks.Values_AllSome(N: 16)",
+            "value": 18.392517467339832,
+            "unit": "ns",
+            "range": "± 0.3257243009194079"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.CollectionBenchmarks.Sequence_AllSome(N: 16)",
+            "value": 19.660463740428288,
+            "unit": "ns",
+            "range": "± 0.0766203260452531"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.CollectionBenchmarks.Sequence_HalfNone(N: 16)",
+            "value": 8.246779923637709,
+            "unit": "ns",
+            "range": "± 0.1649146599126176"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.CollectionBenchmarks.Traverse_AllSome(N: 16)",
+            "value": 31.62577513853709,
+            "unit": "ns",
+            "range": "± 0.5297250336260746"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.CollectionBenchmarks.ToSingleError_FromValidation(N: 16)",
+            "value": 26.507508531212807,
+            "unit": "ns",
+            "range": "± 0.5006956131498239"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.CollectionBenchmarks.Values_AllSome(N: 256)",
+            "value": 204.7128732999166,
+            "unit": "ns",
+            "range": "± 6.69687173723902"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.CollectionBenchmarks.Sequence_AllSome(N: 256)",
+            "value": 199.53346530596414,
+            "unit": "ns",
+            "range": "± 2.473142004536345"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.CollectionBenchmarks.Sequence_HalfNone(N: 256)",
+            "value": 23.959632724523544,
+            "unit": "ns",
+            "range": "± 0.3695085670245658"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.CollectionBenchmarks.Traverse_AllSome(N: 256)",
+            "value": 262.6339817047119,
+            "unit": "ns",
+            "range": "± 8.74201643471373"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.CollectionBenchmarks.ToSingleError_FromValidation(N: 256)",
+            "value": 304.19730679194134,
+            "unit": "ns",
+            "range": "± 1.7625490101186427"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.CollectionBenchmarks.Values_AllSome(N: 4096)",
+            "value": 4121.735542297363,
+            "unit": "ns",
+            "range": "± 15.119836003322948"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.CollectionBenchmarks.Sequence_AllSome(N: 4096)",
+            "value": 2735.3581186930337,
+            "unit": "ns",
+            "range": "± 11.529965723742198"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.CollectionBenchmarks.Sequence_HalfNone(N: 4096)",
+            "value": 227.3901298046112,
+            "unit": "ns",
+            "range": "± 1.316597649831285"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.CollectionBenchmarks.Traverse_AllSome(N: 4096)",
+            "value": 3385.238873799642,
+            "unit": "ns",
+            "range": "± 132.0470315830253"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.CollectionBenchmarks.ToSingleError_FromValidation(N: 4096)",
+            "value": 4185.215749104817,
+            "unit": "ns",
+            "range": "± 25.445777495831376"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.EitherBenchmarks.MapRight_OnRight",
+            "value": 0.040088290348649025,
+            "unit": "ns",
+            "range": "± 0.002964001718607649"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.EitherBenchmarks.MapRight_OnLeft",
+            "value": 0.2823212494452794,
+            "unit": "ns",
+            "range": "± 0.007523206421335449"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.EitherBenchmarks.Swap_OnRight",
+            "value": 0,
+            "unit": "ns",
+            "range": "± 0"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.EitherBenchmarks.Match_OnRight",
+            "value": 0.43172791972756386,
+            "unit": "ns",
+            "range": "± 0.017423661250400086"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.EitherBenchmarks.ToResult_OnLeft",
+            "value": 6.57452529668808,
+            "unit": "ns",
+            "range": "± 0.07904384886228571"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.EqualityBenchmarks.Result_Equals_SameValue",
+            "value": 1.4530348466237386,
+            "unit": "ns",
+            "range": "± 0.009070410348896272"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.EqualityBenchmarks.Result_Equals_Different",
+            "value": 1.4276054814656576,
+            "unit": "ns",
+            "range": "± 0.009766900399636626"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.EqualityBenchmarks.Result_GetHashCode",
+            "value": 1.5640483462015788,
+            "unit": "ns",
+            "range": "± 0.009550159023447443"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.EqualityBenchmarks.Option_Equals_SameValue",
+            "value": 0.5508993860880534,
+            "unit": "ns",
+            "range": "± 0.0042072632825535805"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.EqualityBenchmarks.Option_Equals_None",
+            "value": 0.37310227648417155,
+            "unit": "ns",
+            "range": "± 0.006623387053308058"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.EqualityBenchmarks.Option_GetHashCode",
+            "value": 1.0844049994150797,
+            "unit": "ns",
+            "range": "± 0.007211676844555048"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.EqualityBenchmarks.Either_Equals_SameValue",
+            "value": 1.4615591061909994,
+            "unit": "ns",
+            "range": "± 0.007884543476539078"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.EqualityBenchmarks.Either_GetHashCode",
+            "value": 1.5708358084360758,
+            "unit": "ns",
+            "range": "± 0.005688067788058648"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.EqualityBenchmarks.Result_ToString",
+            "value": 26.20474147796631,
+            "unit": "ns",
+            "range": "± 0.6169871119139896"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.EqualityBenchmarks.Option_ToString",
+            "value": 0.29127060365676877,
+            "unit": "ns",
+            "range": "± 0.003658321045827761"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.EqualityBenchmarks.Either_ToString",
+            "value": 21.163256247838337,
+            "unit": "ns",
+            "range": "± 0.5557118548038896"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.OptionBenchmarks.MapSome_OnSome",
+            "value": 0.5240776621500651,
+            "unit": "ns",
+            "range": "± 0.01344754506806712"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.OptionBenchmarks.BindSome_OnSome",
+            "value": 0.5530393126805624,
+            "unit": "ns",
+            "range": "± 0.009850316734258173"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.OptionBenchmarks.MapSome_OnNone",
+            "value": 0.4840800126393636,
+            "unit": "ns",
+            "range": "± 0.0030337111564824786"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.OptionBenchmarks.Filter_OnSome",
+            "value": 0.5923000453313191,
+            "unit": "ns",
+            "range": "± 0.0036341977597559153"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.OptionBenchmarks.Match_OnSome",
+            "value": 0.6472807458241779,
+            "unit": "ns",
+            "range": "± 0.004145743010221348"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.ParsingBenchmarks.Parse_Int_Success",
+            "value": 8.731648142139116,
+            "unit": "ns",
+            "range": "± 0.023545478619122463"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.ParsingBenchmarks.Parse_Int_Failure",
+            "value": 107.31913952032725,
+            "unit": "ns",
+            "range": "± 2.880612959562455"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.ParsingBenchmarks.Parse_Int_LongFailure",
+            "value": 646.2618494033813,
+            "unit": "ns",
+            "range": "± 39.99215778369064"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.ParsingBenchmarks.Parse_Long_Success",
+            "value": 15.005034799377123,
+            "unit": "ns",
+            "range": "± 0.26659138620243616"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.ParsingBenchmarks.TryParse_Int_Success",
+            "value": 7.673558905720711,
+            "unit": "ns",
+            "range": "± 0.10789121521328618"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.ParsingBenchmarks.TryParse_Int_Failure",
+            "value": 5.33003581315279,
+            "unit": "ns",
+            "range": "± 0.10560925889537101"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.ParsingBenchmarks.Parse_Guid_Success",
+            "value": 19.736466134587925,
+            "unit": "ns",
+            "range": "± 0.026753325210929477"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.ParsingBenchmarks.Parse_DateTime_Success",
+            "value": 85.71706477801006,
+            "unit": "ns",
+            "range": "± 1.3318156826011258"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.ResultBenchmarks.MapOk_OnOk",
+            "value": 0.7723562642931938,
+            "unit": "ns",
+            "range": "± 0.015929730896907093"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.ResultBenchmarks.BindOk_OnOk",
+            "value": 5.866378319760163,
+            "unit": "ns",
+            "range": "± 0.06470758532614847"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.ResultBenchmarks.MapOk_OnErr",
+            "value": 0.16982444934546947,
+            "unit": "ns",
+            "range": "± 0.02671733877057358"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.ResultBenchmarks.MapErr_OnErr",
+            "value": 7.881806507706642,
+            "unit": "ns",
+            "range": "± 0.11132626174341179"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.ResultBenchmarks.Match_OnOk",
+            "value": 1.0820523376266162,
+            "unit": "ns",
+            "range": "± 0.00710263720068304"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.ResultBenchmarks.Validate_Two",
+            "value": 1.0369181608160336,
+            "unit": "ns",
+            "range": "± 0.035660644254674946"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.RopErrorBenchmarks.Combine_CopyOnly_LowerBound(N: 1)",
+            "value": 12.833085894584656,
+            "unit": "ns",
+            "range": "± 0.27079565028601904"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.RopErrorBenchmarks.Combine(N: 1)",
+            "value": 1.1107538615663846,
+            "unit": "ns",
+            "range": "± 0.12542558878337468"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.RopErrorBenchmarks.Combine_CopyOnly_LowerBound(N: 10)",
+            "value": 15.576114416122437,
+            "unit": "ns",
+            "range": "± 0.35732709576117616"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.RopErrorBenchmarks.Combine(N: 10)",
+            "value": 314.05486885706586,
+            "unit": "ns",
+            "range": "± 3.5767307958046373"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.RopErrorBenchmarks.Combine_CopyOnly_LowerBound(N: 100)",
+            "value": 42.140113512674965,
+            "unit": "ns",
+            "range": "± 1.4055391063101257"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.RopErrorBenchmarks.Combine(N: 100)",
+            "value": 2410.517664591471,
+            "unit": "ns",
+            "range": "± 48.11171269342633"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.RopErrorBenchmarks.Combine_CopyOnly_LowerBound(N: 1000)",
+            "value": 303.24410820007324,
+            "unit": "ns",
+            "range": "± 9.86739870190046"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.RopErrorBenchmarks.Combine(N: 1000)",
+            "value": 23351.870071411133,
+            "unit": "ns",
+            "range": "± 563.9267673842127"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.SequenceBenchmarks.Sequence_Manual_AllOk(N: 16)",
+            "value": 16.84557984272639,
+            "unit": "ns",
+            "range": "± 0.43648720114754425"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.SequenceBenchmarks.Sequence_AllOk(N: 16)",
+            "value": 22.818080067634583,
+            "unit": "ns",
+            "range": "± 0.23709761987490824"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.SequenceBenchmarks.Sequence_ErrorAtMiddle(N: 16)",
+            "value": 14.97327670454979,
+            "unit": "ns",
+            "range": "± 0.4073479756512993"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.SequenceBenchmarks.SequenceValidation_AllErr(N: 16)",
+            "value": 101.52251434326172,
+            "unit": "ns",
+            "range": "± 4.0978593056845725"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.SequenceBenchmarks.SequenceValidation_HalfErr(N: 16)",
+            "value": 38.896798153718315,
+            "unit": "ns",
+            "range": "± 0.16672143704141554"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.SequenceBenchmarks.Partition_Half(N: 16)",
+            "value": 47.0291109085083,
+            "unit": "ns",
+            "range": "± 0.7049103793786022"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.SequenceBenchmarks.Sequence_Manual_AllOk(N: 256)",
+            "value": 190.25727208455405,
+            "unit": "ns",
+            "range": "± 4.796948100468729"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.SequenceBenchmarks.Sequence_AllOk(N: 256)",
+            "value": 251.1063538392385,
+            "unit": "ns",
+            "range": "± 3.622073674579473"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.SequenceBenchmarks.Sequence_ErrorAtMiddle(N: 256)",
+            "value": 124.37140949567159,
+            "unit": "ns",
+            "range": "± 1.3532318131482794"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.SequenceBenchmarks.SequenceValidation_AllErr(N: 256)",
+            "value": 856.870335261027,
+            "unit": "ns",
+            "range": "± 17.254793822782826"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.SequenceBenchmarks.SequenceValidation_HalfErr(N: 256)",
+            "value": 267.1432002385457,
+            "unit": "ns",
+            "range": "± 3.5274897072817475"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.SequenceBenchmarks.Partition_Half(N: 256)",
+            "value": 288.0767520268758,
+            "unit": "ns",
+            "range": "± 3.608031355880252"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.SequenceBenchmarks.Sequence_Manual_AllOk(N: 4096)",
+            "value": 3206.031649271647,
+            "unit": "ns",
+            "range": "± 222.4051029322961"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.SequenceBenchmarks.Sequence_AllOk(N: 4096)",
+            "value": 4193.333229064941,
+            "unit": "ns",
+            "range": "± 96.40362333706284"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.SequenceBenchmarks.Sequence_ErrorAtMiddle(N: 4096)",
+            "value": 1746.780918121338,
+            "unit": "ns",
+            "range": "± 12.006471018647803"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.SequenceBenchmarks.SequenceValidation_AllErr(N: 4096)",
+            "value": 11093.833643595377,
+            "unit": "ns",
+            "range": "± 67.15065212836497"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.SequenceBenchmarks.SequenceValidation_HalfErr(N: 4096)",
+            "value": 4178.942436218262,
+            "unit": "ns",
+            "range": "± 25.994351477827298"
+          },
+          {
+            "name": "Sandlada.RopSharp.Benchmarks.SequenceBenchmarks.Partition_Half(N: 4096)",
+            "value": 3793.7183952331543,
+            "unit": "ns",
+            "range": "± 44.11667892188457"
           }
         ]
       }
